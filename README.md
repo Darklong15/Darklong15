@@ -32,12 +32,12 @@ Diseño soluciones modulares orientadas a producción: desde APIs REST y aplicac
 
 ### Proyectos destacados
 
-| Proyecto                                 | Enfoque                                                                                                                       | Stack principal                                   | Estado                    |
-| :--------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------ | :------------------------ |
-| **[ia-personal](https://github.com/Darklong15/ia-personal)** | Plataforma modular de IA *local-first* con ejecución controlada, verificación `HMAC-SHA-256` y auditoría de flujos. | Python, SQLite/FTS5, Ollama/LLMs | **Público (`v0.1.0`)** |
-| **`petcare-api-rest`**                   | API REST modular con validación estricta de esquemas y operaciones CRUD relacionales.                                         | TypeScript, Node.js, Express, Valibot, PostgreSQL | En auditoría para público |
-| **APIs JSON — COPSIJAL A.C.** _(Colab.)_ | Servicios REST de autenticación, membresías, pagos y verificación de credenciales validados con **86 pruebas automatizadas**. | APIs REST, JSON, Testing                          | Producción / Colaborativo |
-| **Plantillas Web Modulares** _(CUCEI)_   | Desarrollo y revisión colaborativa de plantillas web reutilizables para la comunidad universitaria.                           | React, TypeScript, Tailwind CSS v4, Bun           | Colaborativo              |
+| Proyecto | Enfoque | Stack principal | Estado |
+| :--- | :--- | :--- | :--- |
+| **[`ia-personal`](https://github.com/Darklong15/ia-personal)** | Plataforma modular de IA *local-first* con ejecución controlada, verificación `HMAC-SHA-256` y auditoría de flujos. | Python, SQLite/FTS5, Ollama/LLMs | Público (`v0.1.0`) |
+| **APIs JSON — COPSIJAL A.C.** *(Colab.)* | Servicios REST de autenticación, membresías, pagos y verificación de credenciales validados con **86 pruebas automatizadas**. | APIs REST, JSON, Testing | Producción / Colaborativo |
+| **Plantillas Web Modulares** *(CUCEI)* | Desarrollo y revisión colaborativa de plantillas web reutilizables para la comunidad universitaria. | React, TypeScript, Tailwind CSS v4, Bun | Colaborativo |
+
 
 > [!TIP]
 > **Próximas publicaciones en portafolio:** `spam-classifier-mlp` (redes neuronales con 99.02% de precisión en Python), `iot-edge-smart-home` (ESP32, MicroPython, Docker, AWS EC2, MQTT/gRPC) y `cybersec-siem-forensics-lab` (Wazuh SIEM, Wireshark, auditoría SHA-256 y MongoDB RBAC).
