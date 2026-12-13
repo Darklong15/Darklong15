@@ -1,73 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Eriberto Orozco - Darklong15 Engineering Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Eriberto Orozco - Darklong15">
   <defs>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="1" />
-    </pattern>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#111C33" />
+    </linearGradient>
+    <linearGradient id="hex-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
   </defs>
 
   
-  <rect width="1200" height="300" rx="14" fill="#0F172A" />
-  <rect width="1200" height="300" rx="14" fill="url(#grid)" opacity="0.65" />
-  <rect x="1" y="1" width="1198" height="298" rx="13" fill="none" stroke="#334155" stroke-width="1.5" />
+  <rect width="1200" height="280" rx="14" fill="url(#bg-grad)" />
+  <path d="M 0 220 Q 320 170 640 215 T 1200 190 L 1200 280 L 0 280 Z" fill="#1E293B" opacity="0.28" />
+  <path d="M 0 248 Q 400 210 800 245 T 1200 225 L 1200 280 L 0 280 Z" fill="#1E293B" opacity="0.35" />
+  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="13.5" fill="none" stroke="#1E293B" stroke-width="1.5" />
 
   
-  <rect x="44" y="46" width="4" height="208" rx="2" fill="#38BDF8" />
+  <circle cx="1116" cy="40" r="4.5" fill="#10B981" />
+  <circle cx="1136" cy="40" r="4.5" fill="#38BDF8" />
+  <circle cx="1156" cy="40" r="4.5" fill="#64748B" />
 
   
-  <rect x="70" y="48" width="268" height="28" rx="14" fill="#1E293B" stroke="#334155" stroke-width="1" />
-  <circle cx="88" cy="62" r="4.5" fill="#10B981" />
-  <text x="102" y="66.5" fill="#E2E8F0" font-family="ui-monospace, Consolas, monospace" font-size="12" letter-spacing="0.8">SYSTEMS &amp; FULL-STACK DEV</text>
-
-  
-  <text x="70" y="128" fill="#F8FAFC" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.5">Eriberto Orozco</text>
-  <text x="412" y="128" fill="#38BDF8" font-family="ui-monospace, Consolas, monospace" font-size="22" font-weight="600">@Darklong15</text>
-
-  
-  <text x="70" y="168" fill="#94A3B8" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, sans-serif" font-size="19" font-weight="400">
-    Desarrollo Full-Stack · IA Local-First · Infraestructura, Redes &amp; Seguridad
-  </text>
-
-  
-  <g font-family="ui-monospace, Consolas, monospace" font-size="12.5" fill="#E2E8F0">
-    <rect x="70" y="206" width="76" height="28" rx="6" fill="#1E293B" stroke="#334155" />
-    <text x="108" y="224" text-anchor="middle">Python</text>
-
-    <rect x="156" y="206" width="104" height="28" rx="6" fill="#1E293B" stroke="#334155" />
-    <text x="208" y="224" text-anchor="middle">TypeScript</text>
-
-    <rect x="270" y="206" width="106" height="28" rx="6" fill="#1E293B" stroke="#334155" />
-    <text x="323" y="224" text-anchor="middle">PostgreSQL</text>
-
-    <rect x="386" y="206" width="78" height="28" rx="6" fill="#1E293B" stroke="#334155" />
-    <text x="425" y="224" text-anchor="middle">Docker</text>
-
-    <rect x="474" y="206" width="114" height="28" rx="6" fill="#1E293B" stroke="#334155" />
-    <text x="531" y="224" text-anchor="middle">Cisco CCNA</text>
+  <g transform="translate(155, 140)">
+    
+    <polygon points="0,-84 73,-42 73,42 0,84 -73,42 -73,-42" fill="#0F172A" stroke="url(#hex-stroke)" stroke-width="4" stroke-linejoin="round" />
+    
+    <polygon points="0,-66 57,-33 57,33 0,66 -57,33 -57,-33" fill="#111C33" stroke="#10B981" stroke-width="1.5" stroke-opacity="0.7" stroke-linejoin="round" />
+    
+    <polyline points="-26,-16 -6,0 -26,16" fill="none" stroke="#38BDF8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="2" y1="16" x2="26" y2="16" stroke="#10B981" stroke-width="5" stroke-linecap="round" />
+    
+    <circle cx="0" cy="-66" r="4.5" fill="#38BDF8" />
+    <circle cx="57" cy="33" r="4.5" fill="#10B981" />
+    <circle cx="-57" cy="33" r="4.5" fill="#38BDF8" />
   </g>
 
   
-  <g transform="translate(830, 48)">
-    <rect x="0" y="0" width="320" height="204" rx="10" fill="#1E293B" fill-opacity="0.55" stroke="#334155" stroke-width="1" />
+  <text x="285" y="106" fill="#F8FAFC" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, sans-serif" font-size="52" font-weight="800" letter-spacing="-0.8">Eriberto Orozco</text>
+  <text x="692" y="106" fill="#38BDF8" font-family="ui-monospace, Consolas, monospace" font-size="24" font-weight="600">@Darklong15</text>
+
+  <text x="287" y="146" fill="#94A3B8" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, sans-serif" font-size="22" font-weight="400">
+    Ingeniería Full-Stack · IA Local-First · Infraestructura y Seguridad
+  </text>
+
+  
+  <line x1="287" y1="170" x2="1080" y2="170" stroke="#334155" stroke-width="1.2" />
+
+  
+  <g font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, sans-serif" font-size="14.5" font-weight="600">
     
-    <line x1="90" y1="62" x2="160" y2="102" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="4 3" />
-    <line x1="230" y1="62" x2="160" y2="102" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="4 3" />
-    <line x1="160" y1="102" x2="90" y2="150" stroke="#10B981" stroke-width="1.5" />
-    <line x1="160" y1="102" x2="230" y2="150" stroke="#10B981" stroke-width="1.5" />
+    <rect x="287" y="192" width="126" height="34" rx="17" fill="#172554" fill-opacity="0.7" stroke="#38BDF8" stroke-width="1.2" />
+    <text x="350" y="214" text-anchor="middle" fill="#BAE6FD">Full-Stack</text>
 
     
-    <rect x="36" y="36" width="108" height="34" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2" />
-    <text x="90" y="57" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, Consolas, monospace" font-size="11.5">FULL-STACK</text>
+    <rect x="427" y="192" width="178" height="34" rx="17" fill="#064E3B" fill-opacity="0.65" stroke="#10B981" stroke-width="1.2" />
+    <text x="516" y="214" text-anchor="middle" fill="#A7F3D0">Python · TypeScript</text>
 
-    <rect x="176" y="36" width="108" height="34" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2" />
-    <text x="230" y="57" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, Consolas, monospace" font-size="11.5">LOCAL-AI</text>
+    
+    <rect x="619" y="192" width="140" height="34" rx="17" fill="#064E3B" fill-opacity="0.65" stroke="#10B981" stroke-width="1.2" />
+    <text x="689" y="214" text-anchor="middle" fill="#A7F3D0">Cisco CCNA</text>
 
-    <rect x="110" y="86" width="100" height="34" rx="6" fill="#0F172A" stroke="#F8FAFC" stroke-width="1.2" />
-    <text x="160" y="107" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">CORE SYS</text>
-
-    <rect x="36" y="136" width="108" height="34" rx="6" fill="#0F172A" stroke="#10B981" stroke-width="1.2" />
-    <text x="90" y="157" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, Consolas, monospace" font-size="11.5">NET / SEC</text>
-
-    <rect x="176" y="136" width="108" height="34" rx="6" fill="#0F172A" stroke="#10B981" stroke-width="1.2" />
-    <text x="230" y="157" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, Consolas, monospace" font-size="11.5">IOT / EDGE</text>
+    
+    <rect x="773" y="192" width="194" height="34" rx="17" fill="#172554" fill-opacity="0.7" stroke="#38BDF8" stroke-width="1.2" />
+    <text x="870" y="214" text-anchor="middle" fill="#BAE6FD">Docker · Cloud · IoT</text>
   </g>
 </svg>

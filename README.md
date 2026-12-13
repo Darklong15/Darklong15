@@ -3,11 +3,12 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Ubicaci%C3%B3n-Guadalajara%2C%20MX-1E293B?style=flat-square&logo=googlemaps&logoColor=38BDF8" alt="Ubicación" />
-  <img src="https://img.shields.io/badge/Ingenier%C3%ADa%20Inform%C3%A1tica-CUCEI%20UdeG-1E293B?style=flat-square&logo=academia&logoColor=38BDF8" alt="CUCEI UdeG" />
-  <img src="https://img.shields.io/badge/Certificaci%C3%B3n-Cisco%20CCNA-1E293B?style=flat-square&logo=cisco&logoColor=10B981" alt="Cisco CCNA" />
+  <img src="https://img.shields.io/badge/ubicaci%C3%B3n-Guadalajara%2C%20MX-0EA5E9?style=flat-square" alt="Ubicación" />
+  <img src="https://img.shields.io/badge/ingenier%C3%ADa-CUCEI%20UdeG-2563EB?style=flat-square" alt="CUCEI UdeG" />
+  <img src="https://img.shields.io/badge/certificaci%C3%B3n-Cisco%20CCNA-10B981?style=flat-square&logo=cisco&logoColor=white" alt="Cisco CCNA" />
+  <img src="https://img.shields.io/badge/enfoque-Full--Stack%20%C2%B7%20Local--AI-334155?style=flat-square" alt="Enfoque" />
   <a href="https://www.linkedin.com/in/eriberto-orozco-rosas-853858314">
-    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0F172A?style=flat-square&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
 
