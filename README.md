@@ -46,7 +46,7 @@ Diseño soluciones modulares orientadas a producción: desde APIs REST y aplicac
 
 ### Stack técnico
 
-* **Backend, IA & Automatización:** Python (ML / MicroPython), FastAPI, Node.js, Bun, TypeScript, Express, PHP, SQLite/FTS5, Ollama, OpenAI API, `faster-whisper` / `piper-tts`, PowerShell (auditoría y hashing SHA-256).
+- **Backend, IA & Automatización:** Python (ML / MicroPython), FastAPI, Node.js, Bun, TypeScript, Express, PHP, SQLite/FTS5, Ollama, OpenAI API, `faster-whisper` / `piper-tts`, PowerShell (auditoría y hashing SHA-256).
 - **Frontend & Web:** React, Angular, JavaScript, Tailwind CSS, HTML5, CSS3, SVG técnico.
 - **Bases de Datos:** PostgreSQL, MySQL, Oracle SQL, MongoDB (RBAC), Supabase.
 - **Redes, Ciberseguridad & Infraestructura:** Cisco CCNA, Wazuh SIEM, Wireshark, Linux (Ubuntu), Docker, AWS EC2, ESP32 / MQTT, DNS (SPF/DKIM/DMARC), Git/GitHub, Vercel.
