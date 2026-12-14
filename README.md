@@ -34,7 +34,7 @@ Diseño soluciones modulares orientadas a producción: desde APIs REST y aplicac
 
 | Proyecto | Enfoque | Stack principal | Estado |
 | :--- | :--- | :--- | :--- |
-| **[`ia-personal`](https://github.com/Darklong15/ia-personal)** | Plataforma modular de IA *local-first* con ejecución controlada, verificación `HMAC-SHA-256` y auditoría de flujos. | Python, SQLite/FTS5, Ollama/LLMs | Público (`v0.1.0`) |
+| **[`ia-personal`](https://github.com/Darklong15/ia-personal)** | Plataforma modular *local-first* (**197 tests**, 0 deps en núcleo) con API interna *fail-safe* (loopback/VPN), aprobaciones remotas `HMAC-SHA-256` y voz local en RAM (`faster-whisper` / `piper-tts`). | Python, FastAPI, SQLite/FTS5, Ollama/LLMs | Público (`v0.2.0`) |
 | **APIs JSON — COPSIJAL A.C.** *(Colab.)* | Servicios REST de autenticación, membresías, pagos y verificación de credenciales validados con **86 pruebas automatizadas**. | APIs REST, JSON, Testing | Producción / Colaborativo |
 | **Plantillas Web Modulares** *(CUCEI)* | Desarrollo y revisión colaborativa de plantillas web reutilizables para la comunidad universitaria. | React, TypeScript, Tailwind CSS v4, Bun | Colaborativo |
 
