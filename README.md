@@ -34,7 +34,7 @@ Diseño soluciones modulares orientadas a producción: desde APIs REST y aplicac
 
 | Proyecto | Enfoque | Stack principal | Estado |
 | :--- | :--- | :--- | :--- |
-| **[`ia-personal`](https://github.com/Darklong15/ia-personal)** | Plataforma modular *local-first* (**197 tests**, 0 deps en núcleo) con API interna *fail-safe* (loopback/VPN), aprobaciones remotas `HMAC-SHA-256` y voz local en RAM (`faster-whisper` / `piper-tts`). | Python, FastAPI, SQLite/FTS5, Ollama/LLMs | Público (`v0.2.0`) |
+| **[`ia-personal`](https://github.com/Darklong15/ia-personal)** | Plataforma modular de IA *local-first* (**300 tests**, 0 deps en núcleo, **7 Agent Skills**) con API interna *fail-safe*, aprobaciones `HMAC-SHA-256`, voz local/neuronal en RAM (`piper` / `Qwen3-TTS` V14 + DSP), simulador visual 240×240, consola web offline `chat-ui` y organizador CLI `organize`. | Python, FastAPI, SQLite/FTS5, Ollama, Voice/DSP | Público (`v0.3.0`) |
 | **APIs JSON — COPSIJAL A.C.** *(Colab.)* | Servicios REST de autenticación, membresías, pagos y verificación de credenciales validados con **86 pruebas automatizadas**. | APIs REST, JSON, Testing | Producción / Colaborativo |
 | **Plantillas Web Modulares** *(CUCEI)* | Desarrollo y revisión colaborativa de plantillas web reutilizables para la comunidad universitaria. | React, TypeScript, Tailwind CSS v4, Bun | Colaborativo |
 
@@ -46,7 +46,7 @@ Diseño soluciones modulares orientadas a producción: desde APIs REST y aplicac
 
 ### Stack técnico
 
-- **Backend, IA & Automatización:** Python (ML / MicroPython), FastAPI, Node.js, Bun, TypeScript, Express, PHP, SQLite/FTS5, Ollama, OpenAI API, `faster-whisper` / `piper-tts`, PowerShell (auditoría y hashing SHA-256).
+- **Backend, IA & Automatización:** Python (ML / MicroPython), FastAPI, Node.js, Bun, TypeScript, Express, PHP, SQLite/FTS5, Ollama, OpenAI API, Agent Skills, voz local/DSP (`faster-whisper`, `piper-tts`, `Qwen3-TTS`), PowerShell (auditoría y hashing SHA-256).
 - **Frontend & Web:** React, Angular, JavaScript, Tailwind CSS, HTML5, CSS3, SVG técnico.
 - **Bases de Datos:** PostgreSQL, MySQL, Oracle SQL, MongoDB (RBAC), Supabase.
 - **Redes, Ciberseguridad & Infraestructura:** Cisco CCNA, Wazuh SIEM, Wireshark, Linux (Ubuntu), Docker, AWS EC2, ESP32 / MQTT, DNS (SPF/DKIM/DMARC), Git/GitHub, Vercel.
